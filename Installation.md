@@ -11,13 +11,13 @@ The installer checks this. It doesn't create your repo, branch or remote. Sort t
 Download both files into the **root of the repository you want to equip**:
 
 - [INSTALL.md](https://github.com/leclerefrederic/kanban-rememory/blob/main/dist/INSTALL.md) — save the file contents as `INSTALL.md`.
-- [kanban-rememory-kit-0.1.49.zip](https://github.com/leclerefrederic/kanban-rememory/raw/refs/heads/main/dist/kanban-rememory-kit-0.1.49.zip) — leave it zipped.
+- [kanban-rememory-kit-0.2.0.zip](https://github.com/leclerefrederic/kanban-rememory/raw/refs/heads/main/dist/kanban-rememory-kit-0.2.0.zip) — leave it zipped.
 
 ```text
 your-repo/
 ├── .git/
 ├── INSTALL.md
-├── kanban-rememory-kit-0.1.49.zip
+├── kanban-rememory-kit-0.2.0.zip
 └── … your project files
 ```
 
@@ -58,7 +58,7 @@ All include Cancellation. Short is the default. If delivery includes testing or 
 ## What lands in the repo
 
 - `kanban-rememory/`: tools, workflow, templates and guides.
-- `kanban-rememory.json`: your configuration, with project `version: 0.0.0` and installed `kit: 0.1.49`.
+- `kanban-rememory.json`: your configuration, with project `version: 0.0.0` and installed `kit: 0.2.0`. Slack and Telegram start inactive on a fresh install. [Remy notifications](https://github.com/leclerefrederic/kanban-rememory/wiki/Remy-notifications)
 - `project/`, or your chosen folder: module boards and the Rememory journal.
 - `AGENTS.md` and `CLAUDE.md`: the agent entry points.
 - `GUARDRAILS.md`: your rules and permissions.

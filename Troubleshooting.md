@@ -37,9 +37,9 @@ A commit changed the candidate, or the recorded check doesn't cover the current 
 
 Ask the agent to resume the current phase and inspect the local and remote Git state. KR can resume an interrupted publication; it must establish what actually shipped before retrying. Don't force-push or rewrite published history to make the records look tidy.
 
-## Telegram is silent
+## Remy is silent
 
-Use [Remy and Telegram](https://github.com/leclerefrederic/kanban-rememory/wiki/Remy-and-Telegram) and the [setup guide](https://github.com/leclerefrederic/kanban-rememory/blob/main/kanban-rememory/documentation/telegram-setup.md). Check the bot, the fresh setup code and the test receipt. If an alert's delivery is uncertain, inspect Telegram before asking for a retry.
+Run `python3 kanban-rememory/orchestrator/tools/notifications.py status` from the repository root. Check that the service is configured and active, and that its local configuration file is present. For Slack, test the webhook in its intended channel. For Telegram, check the bot and confirm the setup test arrived. If delivery is uncertain, check the affected destination before retrying. [Remy notifications](https://github.com/leclerefrederic/kanban-rememory/wiki/Remy-notifications)
 
 ## The sandbox says no
 

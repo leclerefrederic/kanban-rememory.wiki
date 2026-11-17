@@ -15,7 +15,7 @@ No background service. No Cards to drag around by hand. Open the repo, open your
 | Understand Cards, boards and phases | [How KR works](https://github.com/leclerefrederic/kanban-rememory/wiki/How-KR-works) |
 | Keep control of scope and publication | [Permissions and publishing](https://github.com/leclerefrederic/kanban-rememory/wiki/Permissions-and-publishing) |
 | Pick up after a break or switch agents | [Resume without the recap speech](https://github.com/leclerefrederic/kanban-rememory/wiki/Resume-work) |
-| Get a nudge when you're needed | [Remy and Telegram](https://github.com/leclerefrederic/kanban-rememory/wiki/Remy-and-Telegram) |
+| Get a nudge when you're needed | [Remy notifications](https://github.com/leclerefrederic/kanban-rememory/wiki/Remy-notifications) |
 | Get unstuck | [Troubleshooting](https://github.com/leclerefrederic/kanban-rememory/wiki/Troubleshooting) |
 
 ## Why this exists
@@ -30,7 +30,7 @@ A Card records the agreement. Its folder shows its stage. The Rememory journal k
 
 KR uses KR to build KR. During development, five Cards went from request through merge in one pass, without intervention during execution. The owner never had to move a Card by hand.
 
-**0.1.49 is the first version its creator calls stable.** These guides describe that kit. Your own project's release number starts separately at `0.0.0` when installed.
+**0.1.49 is the first version its creator calls stable.** These guides cover kit `0.2.0`. Your own project's release number starts separately at `0.0.0` when installed.
 
 Bring one real task. World domination can wait in the backlog.
 

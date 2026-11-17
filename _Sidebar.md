@@ -8,7 +8,7 @@
 - [How KR works](https://github.com/leclerefrederic/kanban-rememory/wiki/How-KR-works)
 - [Permissions and publishing](https://github.com/leclerefrederic/kanban-rememory/wiki/Permissions-and-publishing)
 - [Resume work](https://github.com/leclerefrederic/kanban-rememory/wiki/Resume-work)
-- [Remy and Telegram](https://github.com/leclerefrederic/kanban-rememory/wiki/Remy-and-Telegram)
+- [Remy notifications](https://github.com/leclerefrederic/kanban-rememory/wiki/Remy-notifications)
 - [Troubleshooting](https://github.com/leclerefrederic/kanban-rememory/wiki/Troubleshooting)
 
 [Repository](https://github.com/leclerefrederic/kanban-rememory) · [README](https://github.com/leclerefrederic/kanban-rememory#readme)
